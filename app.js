@@ -27,6 +27,10 @@ const server = http.createServer((req, res) => {
   emitter.emit(pathname, req, res, query);
 });
 
+
+console.log("1")
+
+
 server.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
 });
