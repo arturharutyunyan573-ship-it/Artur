@@ -27,8 +27,10 @@ const server = http.createServer((req, res) => {
   emitter.emit(pathname, req, res, query);
 });
 
+function aaa(){
 
-console.log("1")
+}
+aaa()
 
 
 server.listen(PORT, () => {
